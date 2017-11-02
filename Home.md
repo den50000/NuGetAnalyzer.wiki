@@ -26,7 +26,7 @@ Which is mean that latest angularjs is 1.6.6 but 1.2.18 is used. On this package
 
 > \>  /jQuery
 >
-> \>        /1.10.2
+> \>         1.10.2
 >
 > \>         2.1.1
 
